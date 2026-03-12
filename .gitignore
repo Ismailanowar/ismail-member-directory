@@ -1,0 +1,6 @@
+*.log
+*.zip
+*.sql
+node_modules/
+vendor/
+.DS_Store
